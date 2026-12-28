@@ -1,8 +1,8 @@
-= ruby-string-crypt
+= string-crypt
 
-ruby-string-crypt is a backwards compatible implementation of
-String#crypt for Ruby, so that the core String#crypt can be deprecated
-and later removed.
+string-crypt is a backwards compatible implementation of
+String#crypt for Ruby 4.1+. Ruby 4.1 deprecated string-crypt, and Ruby
+4.2 will remove it.
 
 String#crypt calls crypt(3) or crypt_r(3) for operating system-specific
 password hashing.  In cases where neither crypt(3) nor crypt_r(3) is
@@ -39,25 +39,22 @@ testing.
 
 == Reporting issues/bugs
 
-ruby-string-crypt uses GitHub Issues for tracking issues/bugs:
+string-crypt uses GitHub Issues for tracking issues/bugs:
 
-  https://github.com/jeremyevans/ruby-string-crypt/issues
+  https://github.com/ruby/string-crypt/issues
 
 == Contributing
 
 The source code is on GitHub:
 
-  https://github.com/jeremyevans/ruby-string-crypt
+  https://github.com/ruby/string-crypt
 
 To get a copy:
 
-  git clone git://github.com/jeremyevans/ruby-string-crypt.git
+  git clone git://github.com/ruby/string-crypt.git
 
 == Platforms Supported
 
-Ruby 2.1+ is supported. This library does not currently offer
-support for JRuby.
-
-== Maintainer
-
-Jeremy Evans <code@jeremyevans.net>
+Ruby 4.1+ is supported. This is not needed on older versions of Ruby,
+as String#crypt is supported on those versions. This library does not
+currently offer support for JRuby.
