@@ -10,6 +10,9 @@ Gem::Specification.new do |s|
   s.files = %w(BSDL CHANGELOG README.rdoc Rakefile test/test_string_crypt.rb) + Dir['ext/string/crypt/{crypt.c,extconf.rb}']
   s.license = 'BSD-2-Clause'
   s.extensions << 'ext/string/crypt/extconf.rb'
+  s.add_development_dependency "rake"
+  s.add_development_dependency "rake-compiler"
+  s.add_development_dependency "minitest"
   s.description = <<END
 This provides a backwards-compatible String#crypt method that will
 work when String#crypt is deprecated or removed from Ruby.
